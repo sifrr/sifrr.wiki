@@ -1,1 +1,1 @@
-- sifrr project | MIT licenced | by @aadityataparia -
+sifrr project | MIT licenced | by @aadityataparia
